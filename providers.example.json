@@ -1,0 +1,57 @@
+[
+  {
+    "name": "groq-whisper-large-v3",
+    "type": "openai_compatible",
+    "base_url": "https://api.groq.com/openai/v1",
+    "model": "whisper-large-v3",
+    "api_key_env": "GROQ_API_KEY",
+    "language": "hi",
+    "price_per_hour": null,
+    "currency": "USD"
+  },
+  {
+    "name": "groq-whisper-large-v3-turbo",
+    "type": "openai_compatible",
+    "base_url": "https://api.groq.com/openai/v1",
+    "model": "whisper-large-v3-turbo",
+    "api_key_env": "GROQ_API_KEY",
+    "language": "hi",
+    "price_per_hour": null,
+    "currency": "USD"
+  },
+  {
+    "name": "sarvam-saaras-v4",
+    "type": "sarvam",
+    "model": "saaras:v4",
+    "mode": "transcribe",
+    "api_key_env": "SARVAM_API_KEY",
+    "price_per_hour": null,
+    "currency": "INR"
+  },
+  {
+    "name": "sarvam-saaras-v4-codemix",
+    "type": "sarvam",
+    "model": "saaras:v4",
+    "mode": "codemix",
+    "api_key_env": "SARVAM_API_KEY",
+    "price_per_hour": null,
+    "currency": "INR"
+  },
+  {
+    "name": "cloudflare-whisper-turbo",
+    "type": "cloudflare",
+    "model": "@cf/openai/whisper-large-v3-turbo",
+    "account_id_env": "CLOUDFLARE_ACCOUNT_ID",
+    "api_token_env": "CLOUDFLARE_API_TOKEN",
+    "price_per_hour": null,
+    "currency": "USD"
+  },
+  {
+    "name": "local-whisper-small-cpu",
+    "type": "faster_whisper",
+    "model": "small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "price_per_hour": null
+  }
+]

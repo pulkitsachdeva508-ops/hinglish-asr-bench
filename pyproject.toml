@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hinglish-asr-bench"
+version = "0.1.0"
+description = "Benchmark speech-to-text systems on Hindi and Hinglish audio: WER, CER, speed and cost."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = []  # the core uses only the standard library
+
+[project.optional-dependencies]
+local = ["faster-whisper"]  # brings numpy, used by the WAV decoder
+dev = ["pytest"]
+
+[project.scripts]
+asrbench = "asrbench.__main__:main"
+
+[tool.setuptools]
+packages = ["asrbench", "asrbench.providers"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="809" height="208" viewBox="0 0 809 208" font-family="system-ui, sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="16" y="28" font-size="15" font-weight="600" fill="#1b1d2a">Word error rate (lower is better)</text>
+<text x="16" y="68" fill="#1b1d2a">whisper-large-v3-turbo (cpu int8)</text>
+<rect x="279" y="54" width="97.0" height="20" rx="3" fill="#3a4fd9"/>
+<text x="384.0" y="68" fill="#1b1d2a">29.5%  <tspan fill="#5d6178">RTF 1.394</tspan></text>
+<text x="16" y="102" fill="#1b1d2a">whisper-small (cpu int8)</text>
+<rect x="279" y="88" width="177.2" height="20" rx="3" fill="#3a4fd9"/>
+<text x="464.2" y="102" fill="#1b1d2a">53.8%  <tspan fill="#5d6178">RTF 0.962</tspan></text>
+<text x="16" y="136" fill="#1b1d2a">whisper-base (cpu int8)</text>
+<rect x="279" y="122" width="352.5" height="20" rx="3" fill="#3a4fd9"/>
+<text x="639.5" y="136" fill="#1b1d2a">107.0%  <tspan fill="#5d6178">RTF 0.212</tspan></text>
+<text x="16" y="170" fill="#1b1d2a">whisper-tiny (cpu int8)</text>
+<rect x="279" y="156" width="360.0" height="20" rx="3" fill="#3a4fd9"/>
+<text x="647.0" y="170" fill="#1b1d2a">109.3%  <tspan fill="#5d6178">RTF 0.326</tspan></text>
+</svg>

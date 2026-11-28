@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+results/*
+!results/README.md
+.env
+providers.json
+!results/2026-11-28_fleurs-hi-test-40_cpu/
